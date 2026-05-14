@@ -1,0 +1,33 @@
+{
+  "serializationVersion": 2,
+  "settingsParts": [
+    {
+      "suppressions": [],
+      "suppressAppStoreWarnings": false,
+      "showSuppressionInfo": true,
+      "type": "Mendix.Modeler.Suppressions.SuppressionRules, Mendix.Modeler.Core, Version=11.10.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    {
+      "suppressions": [],
+      "disabledBestPractices": [],
+      "readRecommendations": [
+        {
+          "code": "MXP006",
+          "locationObjects": [
+            {
+              "uuid": "cbbeea42-12b0-4eab-adce-39bfec8d629e",
+              "fullPath": "MyFirstModule.ACT_Course_ScheduleTrainingEvent"
+            },
+            {
+              "uuid": "79ebd4b8-1a21-48af-b011-0d1b1220b705",
+              "fullPath": "actionButton2 (ActionButton) < container4 (DivContainer) < 7ca71be3-cbe1-4e2d-89b5-6dbb50525b33 (WidgetValue) < b29f87af-dfe0-4e75-8859-37fe61ba3bc8 (WidgetProperty) < d6030f3f-faed-4e3c-bd99-c435d3ee54c3 (WidgetObject) < gallery1 (CustomWidget) < container2 (DivContainer) < 24281f02-d074-4312-9bcf-882bbd35193d (LayoutGridColumn) < d9715de7-b617-44c2-a350-75e310cb8d56 (LayoutGridRow) < layoutGrid2 (LayoutGrid) < 0bb445e1-2061-44ee-82bd-5b3934f623a5 (LayoutCallArgument) < 30935028-3dbd-4f6a-b061-b715ae9bd5b5 (LayoutCall) < MyFirstModule.Course_Overview"
+            }
+          ]
+        }
+      ],
+      "suppressedRecommendations": [],
+      "hasShownRecommendationsNotificationForThisApp": true,
+      "type": "Mendix.Modeler.MxAssist.PerformanceBot.Serialization.Configuration.PerformanceBotConfiguration, Mendix.Modeler.MxAssist.PerformanceBot.Serialization, Version=11.10.0.0, Culture=neutral, PublicKeyToken=null"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Mendix
+.mendix-cache/
+deployment/run/
+deployment/data/
+deployment/web/
+deployment/model/lib/
+theme-cache/
+
+# IDE
+*.launch
+project-settings.user
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
